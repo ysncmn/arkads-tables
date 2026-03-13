@@ -16,29 +16,19 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Custom CSS
+# Hero Section
 st.markdown("""
-<style>
-    .main-header {
-        font-size: 3.5rem;
-        font-weight: bold;
-        color: #1f77b4;
-        text-align: center;
-        margin-bottom: 0.5rem;
-    }
-    .sub-header {
-        font-size: 1.8rem;
-        color: #555;
-        text-align: center;
-        margin-bottom: 1.5rem;
-        font-weight: 500;
-    }
-</style>
+<div style='text-align: center; padding: 2rem 0;'>
+    <h1 style='font-size: 3.5rem; font-weight: 700; color: #1f77b4; margin-bottom: 0.5rem;'>
+        Arkad's Tables
+    </h1>
+    <p style='font-size: 1.4rem; color: #555; font-weight: 400;'>
+        Arkad's Suite Financial Tables Module
+    </p>
+</div>
 """, unsafe_allow_html=True)
 
-# Başlık
-st.markdown('<h1 class="main-header">Arkad\'s Tables</h1>', unsafe_allow_html=True)
-st.markdown('<p class="sub-header">Arkad\'s Suite Financial Tables Module</p>', unsafe_allow_html=True)
+st.markdown("---")
 
 st.markdown("---")
 
